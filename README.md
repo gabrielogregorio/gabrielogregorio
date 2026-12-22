@@ -142,13 +142,13 @@
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/gabrielogregorio/vicefit">🏋️‍♂️ Vice Fit</a></h3>
-An exercise app for Wear OS.<br/>
+An exercise app for Wear OS, designed to look like it’s from GTA VI.<br/>
 <a href="https://github.com/gabrielogregorio/vicefit"><img alt="Repository: quick-note" src="https://img.shields.io/github/stars/gabrielogregorio/vicefit?style=flat-square&logo=github&label=stars&color=00cc00"></a>
 <img alt="Last commit of quick-note" src="https://img.shields.io/github/last-commit/gabrielogregorio/vicefit?style=flat-square&label=last%20commit&color=00cc00">
 </td>
 
 <td width="50%" valign="top">
-<a href="https://github.com/gabrielogregorio/vicefit"><img src="https://raw.githubusercontent.com/gabrielogregorio/vicefit/main/docs/media/cover.gif" alt="An exercise app for Wear OS" width="360"></a>
+<a href="https://github.com/gabrielogregorio/vicefit"><img src="https://raw.githubusercontent.com/gabrielogregorio/vicefit/main/docs/media/cover.gif" alt="An exercise app for Wear OS, designed to look like it’s from GTA VI" width="360"></a>
 </td>
 
 </tr>
