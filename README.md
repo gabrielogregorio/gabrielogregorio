@@ -142,7 +142,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/gabrielogregorio/vicefit">🏋️‍♂️ Vice Fit</a></h3>
-An exercise app for Wear OS.
+An exercise app for Wear OS.<br/>
 <a href="https://github.com/gabrielogregorio/vicefit"><img alt="Repository: quick-note" src="https://img.shields.io/github/stars/gabrielogregorio/vicefit?style=flat-square&logo=github&label=stars&color=00cc00"></a>
 <img alt="Last commit of quick-note" src="https://img.shields.io/github/last-commit/gabrielogregorio/vicefit?style=flat-square&label=last%20commit&color=00cc00">
 </td>
