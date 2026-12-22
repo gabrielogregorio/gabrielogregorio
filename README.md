@@ -134,7 +134,28 @@
 
 ## /PROJECTS
 
+
+
+
 <table>
+
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/gabrielogregorio/vicefit">🏋️‍♂️ Vice Fit</a></h3>
+An exercise app for Wear OS.
+<a href="https://github.com/gabrielogregorio/vicefit"><img alt="Repository: quick-note" src="https://img.shields.io/github/stars/gabrielogregorio/vicefit?style=flat-square&logo=github&label=stars&color=00cc00"></a>
+<img alt="Last commit of quick-note" src="https://img.shields.io/github/last-commit/gabrielogregorio/vicefit?style=flat-square&label=last%20commit&color=00cc00">
+</td>
+
+<td width="50%" valign="top">
+<a href="https://github.com/gabrielogregorio/vicefit"><img src="https://raw.githubusercontent.com/gabrielogregorio/vicefit/main/docs/media/cover.gif" alt="An exercise app for Wear OS" width="360"></a>
+</td>
+
+</tr>
+
+
+
+  
 <tr>
 <td width="50%" valign="top">
 
@@ -161,6 +182,9 @@ My own media server: Python on a Raspberry Pi and a Fire TV app.
 
 </td>
 </tr>
+
+
+
 <tr>
 <td width="50%" valign="top">
 
@@ -210,6 +234,9 @@ Physical tic-tac-toe with LEDs, buttons and sound, built with Arduino and Python
 <a href="https://github.com/gabrielogregorio/quick-note"><img src="https://gabrielogregorio.vercel.app/projects/quick-note.gif" alt="The extension open in the browser, with a yellow note taking quick notes" width="360"></a>
 
 </td>
+
+
+
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/gabrielogregorio/quick-note">📝 Quick Note</a></h3>
@@ -222,6 +249,9 @@ Chrome and Edge extension: jot down an idea instantly with <kbd>Alt</kbd> + <kbd
 </td>
 </tr>
 </table>
+
+
+
 
 ## /DEVKIT
 
